@@ -357,11 +357,21 @@ For a strictly comparable analysis, re-estimate the baseline using the same comp
 
 **3. What I changed, and why**
 
-I kept the basic code approach. I then made a follow-up request for more explicit output of the Sargan statistic and p-value. The written interpretation was revised into my own words.
+I made a follow-up request to report the Sargan
+statistic and p-value separately. The final notebook
+retains the two-instrument specification but uses
+conventional rather than robust standard errors.
 
 **4. What I verified, and against what**
 
-Use notebook output to check two-instrument coefficient, SE and N. See the next entry for the revised requested code and explicit test output. Do not represent the initial code as the final script if the follow-up version was actually used.
+I compared the initial AI suggestion with the final
+notebook code and saved outputs.
+
+The two-instrument IV estimate is 0.1571
+(SE = 0.0526, N = 3,010).
+
+The final specification and Sargan test results
+are documented in Entry 4 and reviewed in Entry 16.
 
 ---
 
@@ -466,11 +476,20 @@ For a fair comparison, both models should use the same observations. If the two-
 
 **3. What I changed, and why**
 
-I asked a clearer follow-up question to make the code print the statistic and p-value separately and to include a robust test. I kept the resulting simple code and rewrote the report discussion in my own words.
+The final notebook uses conventional standard errors with a degrees-of-freedom adjustment instead of robust standard errors. It reports the Sargan test but does not include the Wooldridge over-identification test suggested by AI.
 
 **4. What I verified, and against what**
 
-Compare own notebook output: IV 0.1571 (SE 0.0524), N=3,010; Sargan 1.2482 (p=0.2639), Wooldridge p=0.2600. Check the printed result; these values are student-provided and not independently verified here.
+I compared the final notebook code and saved outputs.
+
+- Two-instrument IV: 0.1571
+- Standard error: 0.0526
+- Sample size: 3,010
+- Joint first-stage F-statistic: 7.89
+- Sargan statistic: 1.2482
+- Sargan p-value: 0.2639
+
+The final notebook does not report a Wooldridge test. Failure to reject the Sargan test does not establish instrument validity.
 
 ---
 
@@ -563,11 +582,21 @@ The interpretation also depends on whether the included geographic variables are
 
 **3. What I changed, and why**
 
-I kept the short OLS code and rewrote the written explanation in my own language. I did not change the code because it already used the requested variables, estimator and outputs. [Confirm whether your actual notebook included the same control list.]
+The final notebook retains OLS with HC3 robust standard errors but includes smsa in addition to the demographic and geographic controls suggested by AI.
+
+Education, experience, and experience squared remain excluded from the placebo regression.
 
 **4. What I verified, and against what**
 
-Compare the own Colab regression output with coefficient −0.0198, SE 0.0180, p=0.2698, 95% CI [−0.0550, 0.0154], N=3,010. Check that no `educ`, `exper`, or `expersq` is included. Only claim checks you actually made.
+I compared the final notebook code and saved outputs.
+
+- Coefficient: -0.0215
+- Standard error: 0.0181
+- P-value: 0.2342
+- 95% confidence interval: [-0.0570, 0.0139]
+- Sample size: 3,010
+
+The regression uses HC3 robust standard errors. Some geographic controls are measured in 1976 and may be affected by education or residential decisions. The insignificant result does not establish instrument validity.
 
 ---
 
@@ -693,11 +722,13 @@ The relationship was not statistically significant at the 5% level. This means I
 
 **3. What I changed, and why**
 
-I rewrote the AI-generated paragraphs using my own vocabulary and sentence structure before submission. I did not use its prose unchanged. [Add one exact before/after sentence from your submitted report to document this editing, since the final rewritten text was not provided in this conversation.]
+I used AI assistance to organize and revise the four robustness subsections. The final report was updated following the methodological review in Entry 16 to reflect the actual notebook specifications, numerical results, and limitations.
 
 **4. What I verified, and against what**
 
-Cross-check every reported coefficient, SE, p-value and sample size against the Colab output. Check that the final report contains only the analyses actually executed. These are suggested verification steps, not claims that they have already been performed.
+I compared the final report with the saved notebook outputs following the methodological review.
+
+The final report includes the South and non-South estimates, updated standard errors, alternative instrument results, and revised placebo results. The Wooldridge test was removed from the final report because it is not reported in the final notebook. The interpretations were also revised to acknowledge weak instruments, sample composition, and the limitations of the Sargan and placebo tests. No new regressions were executed during this review.
 
 ---
 
