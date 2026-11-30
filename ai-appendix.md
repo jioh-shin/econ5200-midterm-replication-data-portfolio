@@ -950,6 +950,23 @@ The reproduction command completed successfully.
 The results matched Table 1 after rounding. A MissingIDFieldWarning appeared but did not prevent execution. The test was successful in Google Colab, although a fully isolated virtual environment was not verified.
 
 ---
+## Entry 15: Section 4 — Does the Finding Hold?
+
+### Use of AI
+
+I recall receiving some AI assistance while preparing Section 4, but I could not locate the original conversation. Therefore, I cannot confirm the exact prompts or the extent of the assistance.
+
+### Evaluation and verification
+
+Section 4 evaluates Card's main finding based on the baseline estimates and the four robustness exercises.
+
+The conclusion reflects the sensitivity of the IV estimate to sample selection and instrument choice, as well as the limitations of the placebo and over-identification tests.
+
+The numerical results are based on my replication notebook. Related AI assistance for the robustness exercises is documented in the Section 3 entries.
+
+### Documentation limitation
+
+The original AI conversation for this section is unavailable, so a complete transcript and an exact P.R.I.M.E. mapping cannot be provided.
 ## Appendix A — Original conversation excerpts for Entries 7–12
 
 The following records preserve the original Korean questions, selected AI response excerpts, code, and descriptions of screenshot-only messages from the earlier appendix. English request summaries above are paraphrases, not verbatim prompts. This section is not a full transcript.
