@@ -974,6 +974,49 @@ The numerical results are based on my replication notebook. Related AI assistanc
 ### Documentation limitation
 
 The original AI conversation for this section is unavailable, so a complete transcript and an exact P.R.I.M.E. mapping cannot be provided.
+---
+
+## Entry 16: Sections 3 and 4 — Final Methodological Review
+
+### P.R.I.M.E. mapping
+
+- **[Prep]** Review the completed Card (1995) replication notebook.
+- **[Request]** Evaluate the four robustness exercises and the overall conclusion.
+- **[Iterate]** Review each exercise separately using the existing code and saved outputs.
+- **[Mechanism Check]** Examine weak instruments, sample selection, standard error assumptions, control variables, and the limitations of diagnostic tests.
+- **[Evaluate]** Check whether the conclusions are consistent with the actual notebook results.
+
+### Verification log
+
+**1. Full conversation link**
+
+https://chatgpt.com/share/6b0dcbc8-6e54-83ea-85cb-d15aa4c2f13a
+
+**2. AI assistance**
+
+AI reviewed the regional subsample analysis, family background controls, alternative instruments, placebo test, and the overall conclusion in Section 4.
+
+**3. What I changed, and why**
+
+I identified discrepancies between my earlier report and the final notebook outputs. I used the methodological review to identify necessary corrections to the reported results and their interpretation.
+
+**4. What I verified, and against what**
+
+- Regional IV estimates, standard errors, and first-stage F-statistics.
+- Family background estimates and covariance settings.
+- Alternative instrument estimates and the Sargan test.
+- Placebo regression results and control variables.
+- Anderson–Rubin confidence set of [0.029, 0.281].
+- Limitations of weak instruments and instrument validity.
+
+One AI response included an undefined variable, `CONTROLS_data`, in an illustrative code snippet. This variable does not appear in my notebook.
+
+No new regressions were executed during this review. Sections 1 and 2 were not modified.
+
+This conversation documents a follow-up review of the completed analysis and does not replace earlier AI-use records.
+
+---
+
 ## Appendix A — Original conversation excerpts for Entries 7–12
 
 The following records preserve the original Korean questions, selected AI response excerpts, code, and descriptions of screenshot-only messages from the earlier appendix. English request summaries above are paraphrases, not verbatim prompts. This section is not a full transcript.
