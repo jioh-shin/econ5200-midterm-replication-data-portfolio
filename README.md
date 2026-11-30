@@ -31,7 +31,7 @@ python reproduce.py
 
 The command runs `replication_starter_card1995.ipynb` from top to bottom in a fresh kernel and generates `output/headline_table.csv`. The executed notebook is saved in `output/executed/`.
 
-- **Expected runtime:** Approximately 15–18 seconds on Google Colab, excluding dependency installation.
+- **Expected runtime:** Approximately 13–18 seconds on Google Colab, excluding dependency installation. The latest test took 13.2 seconds.
 
 ## Data: source and licence
 
@@ -69,12 +69,12 @@ The notebook includes the following robustness checks:
 | `AUDIT.md` | Peer audit instructions |
 
 ## Use of AI
+- **Sections 1 and 2:** No AI assistance.
+- **Section 3:** AI assistance for robustness checks, Python code, and interpretation of results.
+- **Section 4:** AI assistance for interpretation, methodological review, and report revision.
+- **Section 5:** AI assistance for peer audit troubleshooting, methodological evaluation, and writing.
+- **Section 6:** AI assistance for repository configuration, reproducibility testing, troubleshooting, and README documentation.
 
-AI was used in Section 3 for robustness checks, Python code,
-and interpretation of results.
-
-AI was used in Section 6 for repository configuration,
-reproducibility testing, troubleshooting, and README documentation.
-
-The details of AI assistance are documented in
+The P.R.I.M.E. entries, available conversation records,
+and documentation limitations are provided in
 [ai-appendix.md](ai-appendix.md).
