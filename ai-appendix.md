@@ -97,7 +97,11 @@ This removes only the redundant `south` variable without changing the substantiv
 
 **3. What I changed, and why**
 
-I kept the short specification code, but rewrote the explanatory prose in my own words for the final report. I did not modify the code because the dictionary entries directly matched the notebook fields and I did not identify a useful change. [Confirm whether the optional suggestion to drop `south` was used.]
+The final notebook differs from the initial AI suggestion.
+It estimates separate IV models for the South and non-South
+samples and removes controls that are constant within
+each subsample. It uses conventional standard errors
+with a degrees-of-freedom adjustment.
 
 **4. What I verified, and against what**
 
@@ -116,11 +120,13 @@ The results and methodological limitations were reviewed.
 
 ### P.R.I.M.E. mapping of the original prompt
 
-The final notebook differs from the initial AI suggestion.
-It estimates separate IV models for the South and non-South
-samples and removes controls that are constant within
-each subsample. It uses conventional standard errors
-with a degrees-of-freedom adjustment.
+- **[Prep]** No specific role was assigned.
+- **[Request]** Test how adding `fatheduc`, `motheduc`, and `momdad14` changes the IV estimate for `educ` instrumented by `nearc4`.
+- **[Iterate]** Use `card`, `CONTROLS`, pandas, statsmodels and linearmodels; report IV coefficient, SE and N; no invented results.
+- **[Mechanism Check]** Explain why full sample versus complete cases differs from holding the complete-case sample fixed while adding controls.
+- **[Evaluate]** Separate the impact of missing-data sample selection from family-background adjustment on the return-to-schooling estimate.
+
+
 
 ### Verification log
 
@@ -229,11 +235,29 @@ One caution: This comparison separates the **sample-composition effect** from th
 
 **3. What I changed, and why**
 
-I retained the code and changed the report prose to my own wording. The code was already a simple three-model comparison, and I did not know what meaningful code change would improve it. [Revise if any code was changed during execution.]
+The final notebook uses conventional standard errors
+with a degrees-of-freedom adjustment instead of the
+robust standard errors suggested by AI.
+
+The three-model comparison was retained to distinguish
+sample selection from the inclusion of additional
+family background controls.
 
 **4. What I verified, and against what**
 
-Compare the three-model printout with the notebook output (full N=3,010, complete-case N=2,220; IV estimates 0.1315, 0.0799 and 0.0829). Check robust SE settings before treating 0.0540 and 0.0550 as interchangeable. Document what was actually checked.
+I compared the final notebook code and saved outputs.
+
+- Full-sample baseline IV: 0.1315 (SE = 0.0550),
+  N = 3,010.
+- Complete-case baseline IV: 0.0799, N = 2,220.
+- Complete-case IV with family controls: 0.0829
+  (SE = 0.0768), N = 2,220.
+
+The standard error for the complete-case baseline
+model is not printed in the final notebook.
+
+The covariance settings and interpretation were
+reviewed in the follow-up conversation in Entry 16.
 
 ---
 
