@@ -4,7 +4,10 @@
 
 Sections 1 and 2 were completed without AI assistance.
 
-AI assistance for Sections 3 to 6 is documented below. The P.R.I.M.E. mappings are retrospective, and any limitations regarding missing conversation transcripts are disclosed in the relevant entries.
+AI assistance for Sections 3 to 6 is documented below.
+The P.R.I.M.E. mappings are retrospective, and any
+limitations regarding missing conversation transcripts
+are disclosed in the relevant entries.
 
 ## Entry 1: Section 3, exercise 1 — Regional subsample analysis
 
@@ -1177,6 +1180,5 @@ Some original conversation transcripts could not be
 recovered, and these documentation limitations are
 disclosed in the relevant entries.
 
-The numerical results are based on the actual notebook
-outputs and reproduction tests rather than AI-generated
-estimates.
+The numerical results are based on actual notebook
+outputs and reproduction tests.
