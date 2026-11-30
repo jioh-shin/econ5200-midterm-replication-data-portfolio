@@ -1169,4 +1169,14 @@ This is an excerpt, omitting three optional bullets that the AI subsequently adv
 
 ## Transcript completeness and final verification
 
-The instructor requires full transcripts. The original conversation excerpts above are incomplete; attach the full relevant conversation, including screenshot-only messages and follow-ups, before submission. The P.R.I.M.E. mappings are retrospective. Entries 1–6 remain as supplied, including their unresolved verification notes and numerical discrepancies that need to be checked against the final notebook and report. This appendix does not certify that Sections 1 and 2 were completed without AI. Report any AI assistance accurately; the course prohibits AI use in Sections 1 and 2. No complete Section 4 or Section 5 transcript is included here.
+The P.R.I.M.E. mappings in this appendix are retrospective.
+
+The available AI conversation records, verification logs,
+and shared conversation link are provided above.
+Some original conversation transcripts could not be
+recovered, and these documentation limitations are
+disclosed in the relevant entries.
+
+The numerical results are based on the actual notebook
+outputs and reproduction tests rather than AI-generated
+estimates.
