@@ -1,6 +1,10 @@
 # AI Appendix — Replication Study
 
-> **Before submission:** Confirm that the statement is accurate. This appendix reflects the six visible AI requests about Section 3 (including the follow-up request for the two-instrument test). If you used AI in Sections 4–6 or elsewhere, add those entries as well. Text in [square brackets] requires your own confirmation and must not remain as an unverified claim. The original prompts were not written in explicit P.R.I.M.E. labels; the mapping below describes their content without pretending those labels were in the original prompts.
+## AI Use Declaration
+
+Sections 1 and 2 were completed without AI assistance.
+
+AI assistance for Sections 3 to 6 is documented below. The P.R.I.M.E. mappings are retrospective, and any limitations regarding missing conversation transcripts are disclosed in the relevant entries.
 
 ## Entry 1: Section 3, exercise 1 — Regional subsample analysis
 
