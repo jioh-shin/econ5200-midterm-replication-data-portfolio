@@ -868,7 +868,88 @@ I cloned the repository into a separate folder named `final_test` and ran `pytho
 
 ---
 
+## Entry 13: Section 5 — Peer Audit of Lee (2008)
 
+### P.R.I.M.E. mapping (retrospective)
+
+- **[Prep]** Review the assigned replication repository using the instructor's peer audit instructions.
+- **[Request]** Diagnose reproduction errors and develop a substantive methodological question.
+- **[Iterate]** Test the reproduction command, investigate kernel initialization errors, verify dataset paths, and examine bandwidth selection.
+- **[Mechanism Check]** Understand environment-related errors, absolute and relative file paths, and the bias–variance trade-off in RDD.
+- **[Evaluate]** Distinguish verified findings from unresolved issues and reported numerical results.
+
+### Verification log
+
+**1. Request summary**
+
+I used AI to assist with debugging, methodological evaluation, and drafting the peer audit.
+
+**2. AI assistance**
+
+AI suggested diagnostic commands, explained execution errors, discussed bandwidth selection, and helped organize the final peer audit.
+
+**3. What I changed, and why**
+
+I followed the suggested diagnostic procedures and focused my audit on the hardcoded file path and the justification for the baseline bandwidth of 0.05. I did not modify my peer's original analysis code.
+
+**4. What I verified, and against what**
+
+- Python version: 3.13.18.
+- Initial execution failed after 2.808 seconds.
+- A minimal notebook encountered the same kernel initialization error.
+- The dataset existed, but the notebook referenced an incorrect absolute path.
+- The examined notebook cells manually specified a bandwidth of 0.05.
+- The reported numerical results were not independently reproduced.
+
+The peer audit was filed as a GitHub issue and submitted through Canvas.
+
+**Peer audit:**
+https://github.com/JiaCheng0427/econ5200-midterm-replication/issues/1
+
+**Follow-up AI conversation:**
+https://chatgpt.com/share/6b0d9ec7-7f20-83ea-b638-04da7612c6c7
+
+The linked conversation documents additional diagnostic tests and methodological discussion following earlier AI-assisted work.
+
+---
+## Entry 14: Section 6 — Final reproduction test
+
+### P.R.I.M.E. mapping (retrospective)
+
+- **[Prep]** Test my own repository from a fresh checkout in Google Colab.
+- **[Request]** Diagnose execution errors and measure the reproduction runtime.
+- **[Iterate]** Clone the repository, install dependencies, restart the Colab session, and rerun the reproduction command.
+- **[Mechanism Check]** Understand working directories, package compatibility, and notebook execution.
+- **[Evaluate]** Compare the reproduced estimates with Table 1.
+
+### Verification log
+
+**1. Request summary**
+
+I asked AI how to run my repository and measure its execution time for Section 6.
+
+**2. AI assistance**
+
+AI provided commands for cloning the repository, installing dependencies, and running the reproduction script. AI also helped interpret the execution errors and package warnings.
+
+**3. What I changed, and why**
+
+I followed the suggested commands and restarted the Colab session after receiving package compatibility warnings. I did not modify the econometric analysis during this test.
+
+**4. What I verified, and against what**
+
+The reproduction command completed successfully.
+
+- Notebook runtime: 11 seconds.
+- Total runtime: 13.199 seconds.
+- OLS coefficient: 0.074693.
+- OLS SE: 0.003498.
+- IV coefficient: 0.131504.
+- IV SE: 0.054964.
+
+The results matched Table 1 after rounding. A MissingIDFieldWarning appeared but did not prevent execution. The test was successful in Google Colab, although a fully isolated virtual environment was not verified.
+
+---
 ## Appendix A — Original conversation excerpts for Entries 7–12
 
 The following records preserve the original Korean questions, selected AI response excerpts, code, and descriptions of screenshot-only messages from the earlier appendix. English request summaries above are paraphrases, not verbatim prompts. This section is not a full transcript.
